@@ -33,7 +33,7 @@ The CSV File should have the following headers:
 The "Note" is not actually used by the script, but it is handy to have in there so that you can remember what that folder was for. 
 
 ###Dates
-Dates should be specified in the following way: dd-MM-yyyy or just dd-MM which will impose the current year on the format meaning that it will work every year for that day and month. You can mix and match, put a StartDate as dd-MM-yyyy and an EndDate as dd-MM and it will work fine. 
+Dates should be specified in the following way: dd-MM-yyyy or just MM-dd which will impose the current year on the format meaning that it will work every year for that day and month. You can mix and match, put a StartDate as dd-MM-yyyy and an EndDate as MM-dd and it will work fine. 
 
 #Comments:
 If this wiki was too hard to follow, or you have some suggestions to improve it, don't be afraid to raise an issue. Same goes with bugs and if you feel like it could be improved feel free to branch and send a pull with your changes.
