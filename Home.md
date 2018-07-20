@@ -1,8 +1,8 @@
-#ADFS Illustration Randomizer 
-##About
-The ADFS Illustration Randomizer essentially selects an image at random from a folder stored locally on the ADFS server and sets it as the Illustration for the authentication form.  It's basically just an easy way to make your users a little happier to login to that webapp that they have to use every day. 
+# ADFS Illustration Randomizer 
+## About
+The ADFS Illustration Randomizer essentially selects an image at random from a folder stored locally on the ADFS server and sets it as the Illustration for the authentication form.  It's basically just an easy way to make your users a little happier to login to that web app that they have to use every day. 
 
-##Image Specifications:
+## Image Specifications:
 You really should read this [TechNet article](https://technet.microsoft.com/en-au/library/dn280950.aspx) to get the whole story, but to save a bit of time here's an excerpt: 
 
 >We recommend the dimensions for the illustration to be 1420x1080 pixels @ 96 DPI with a file size of no greater than 200 KB.
